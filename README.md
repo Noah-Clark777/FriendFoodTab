@@ -18,13 +18,13 @@ Styling: CSS
 Tooling: Vite / Create React App
 
 🧩 Architecture & Key Concepts
-Lifting State Up (Core Concept)
+* Lifting State Up (Core Concept):
 Centralized shared state at a higher-level component to synchronize data across the app.
-Derived State Logic
+* Derived State Logic:
 Calculates balances dynamically based on bill inputs and user selections.
-Component Communication
+* Component Communication:
 Props are used to pass data and handlers between components (FriendList, FormSplitBill, etc.).
-Conditional Rendering
+* Conditional Rendering:
 UI changes based on selected friend and app state.
-Event-Driven Updates
+* Event-Driven Updates:
 User actions (adding friends, splitting bills) trigger predictable state updates.
