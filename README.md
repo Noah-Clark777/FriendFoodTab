@@ -4,18 +4,18 @@ A React application that allows users to manage shared expenses with friends, tr
 This project focuses on lifting state, managing shared data between components, and modeling real-world financial interactions in React.
 
 ✨ Features:
-Add and manage a list of friends
-Split bills between you and a selected friend
-Track who owes who and how much
-Real-time balance updates based on user input
-Conditional UI flows (select friend → split bill → update state)
-Responsive and simple user interface
+* Add and manage a list of friends
+* Split bills between you and a selected friend
+* Track who owes whom and how much
+* Real-time balance updates based on user input
+* Conditional UI flows (select friend → split bill → update state)
+* Responsive and simple user interface
 
 🧰 Tech Stack:
-Frontend: React
-State Management: useState (lifted state pattern)
-Styling: CSS
-Tooling: Vite / Create React App
+* Frontend: React
+* State Management: useState (lifted state pattern)
+* Styling: CSS
+* Tooling: Vite / Create React App
 
 🧩 Architecture & Key Concepts
 * Lifting State Up (Core Concept):
